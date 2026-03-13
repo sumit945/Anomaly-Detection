@@ -1,0 +1,45 @@
+# Training Configuration
+exp_name: "AnomalyAudioNet_Training"
+
+# Architecture Parameters
+num_classes: 15
+feature_dim: 512
+env_dim: 4
+gnn_layers: 3
+num_heads: 8
+
+# Data
+batch_size: 64
+num_workers: 8
+
+# Training Stages
+run_stage_1: True
+run_stage_2: True
+run_stage_3: True
+
+stage1_epochs: 50
+stage2_epochs: 100
+stage3_epochs: 20
+
+# Optimizer & Scheduler
+learning_rate_pretrain: 1.0e-3
+learning_rate_joint: 3.0e-4
+learning_rate_finetune: 5.0e-6
+weight_decay: 1.0e-4
+clip_grad_norm: 5.0
+
+# Loss Weights
+loss_weights:
+  cls: 1.0
+  dist: 0.5
+  phys: 0.1
+  unc: 0.2
+  cont: 0.3
+
+# MACLM Parameters
+maclm:
+  memory_size: 5000
+  tau_inst: 0.07
+  tau_proto: 0.05
+  tau_rare: 0.05
+  momentum: 0.9

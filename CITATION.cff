@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Authors"
+    given-names: "Anonymous"
+title: "AnomalyAudioNet: A Multi-Domain Graph-Integrated Neural Framework for Robust Acoustic Anomaly Detection"
+version: 1.0.0
+date-released: 2025-01-01
+url: "https://github.com/anonymous/anomaly-audio-net"

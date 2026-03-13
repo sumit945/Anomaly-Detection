@@ -1,0 +1,26 @@
+# Evaluation/Inference Configuration
+exp_name: "AnomalyAudioNet_Eval"
+num_classes: 15
+feature_dim: 512
+env_dim: 4
+
+data:
+  sample_rate: 16000
+  duration_s: 4.0
+
+evaluation:
+  batch_size: 64
+  num_workers: 4
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1
+    - auc
+    - ece
+    - rmse
+    - nmae
+
+anomaly_thresholds:
+  entropy: 0.8
+  distance: 10.0
